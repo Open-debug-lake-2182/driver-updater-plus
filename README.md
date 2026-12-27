@@ -62,3 +62,4 @@ Turn on the restore point option before your first scan and leave it on permanen
 Driver Updater Plus is an independent utility and is not affiliated with or endorsed by any hardware manufacturer or driver vendor. Device names and driver catalogs referenced here belong to their respective owners. Report contents depend on what the local scan detects.
 
 <!-- m:c0417f5bae -->
+
